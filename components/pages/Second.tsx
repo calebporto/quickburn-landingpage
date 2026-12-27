@@ -34,7 +34,6 @@ export default function SecondPage() {
             <video
                 ref={videoRef}
                 controls
-                muted
                 playsInline
                 preload="metadata"
                 className="w-full h-full object-cover"
