@@ -1,9 +1,24 @@
 import FirstPage from "@/components/pages/First";
+import Image from "next/image";
 
 export default function Home() {
   return (
-    <div className="w-full flex flex-col h-auto bg-black min-h-screen">
-      <FirstPage/>
+    <div>
+      <div className="w-full h-screen fixed inset-0 z-0 bg-black flex flex-col items-center justify-center">
+        <Image
+            src={"/logo-big.png"}
+            className="w-full lg:w-auto h-auto lg:h-4/5 mx-auto my-auto animate-pulse"
+            alt=""
+            width={450}
+            height={750}
+            loading="eager"
+        />
+
+
+      </div>
+      <div className="fixed inset-0 z-10 overflow-y-auto overflow-x-hidden">
+        <FirstPage />
+      </div>
     </div>
   );
 }

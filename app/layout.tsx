@@ -6,7 +6,7 @@ import { SITE_URL, SITE_TITLE, SITE_DESCRIPTION, SITE_NAME } from "./site";
 const poppins = Poppins({
   variable: "--font-poppins",
   subsets: ["latin"],
-  weight: ["300", "400", "500", "600", "700"],
+  weight: ["300", "400", "500", "600", "700", "800", "900"],
   display: "swap",
 });
 
