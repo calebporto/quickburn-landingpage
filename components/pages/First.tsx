@@ -47,7 +47,7 @@ export default function FirstPage() {
                     Clique Aqui
                 </Button>
                 <p className="w-5/6 mx-auto text-xl text-center font-medium text-white">
-                    para entrar para o grupo do
+                    para entrar para a pré lista de lançamento do
                 </p>
                 <p className="text-white text-4xl w-full text-center font-black">QUICK BURN</p>
             </div>

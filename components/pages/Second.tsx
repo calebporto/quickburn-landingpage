@@ -29,8 +29,8 @@ export default function SecondPage() {
     }, []);
 
     return (
-        <div className="flex min-h-screen py-4 px-2 bg-gray-950/95 flex-col">
-            <p className="text-xl text-center font-medium text-white mb-4">Assista ao vídeo abaixo para conhecer o QUICK BURN:</p>
+        <div className="flex min-h-screen py-4 px-2 bg-black/95 flex-col">
+            <p className="[text-shadow:2px_2px_4px_rgba(0,0,0,0.8)] text-xl text-center font-medium text-white mb-4">Assista ao vídeo abaixo para conhecer o QUICK BURN:</p>
             <video
                 ref={videoRef}
                 controls

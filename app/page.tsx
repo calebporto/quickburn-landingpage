@@ -1,6 +1,8 @@
 import Degrade from "@/components/pages/Degrade";
 import FirstPage from "@/components/pages/First";
+import FourthPage from "@/components/pages/Fourth";
 import SecondPage from "@/components/pages/Second";
+import ThirdPage from "@/components/pages/Third";
 import Image from "next/image";
 
 export default function Home() {
@@ -20,6 +22,8 @@ export default function Home() {
         <div className="lg:w-1/2 lg:mx-auto">
           <FirstPage />
           <SecondPage />
+          <ThirdPage />
+          <FourthPage />
         </div>
       </div>
     </div>
