@@ -37,6 +37,7 @@ export default function SecondPage() {
                 playsInline
                 preload="metadata"
                 className="w-full h-full object-cover"
+                poster="/video-cover.jpg"
             >
                 <source src="/video.mp4" type="video/mp4" />
             </video>
